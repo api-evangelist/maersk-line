@@ -94,7 +94,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Maersk Line Agentic Access](https://apis.io/agentic-access/maersk-line/maersk-line-agentic-access/)
+- [Maersk Agentic Access](https://apis.io/agentic-access/maersk-line/maersk-line-agentic-access/)
 
 #### JSON Schema (3)
 
@@ -148,44 +148,60 @@ Postman and Open Collection request collections.
 - [Maersk Track and Trace API](https://apis.io/collections/maersk-line/open-maersk-track-and-trace-api/)
 - [Maersk Verified Gross Mass API](https://apis.io/collections/maersk-line/open-maersk-vgm-api/)
 
-#### Governance rules (2)
+#### Overlays (10)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Maersk Airbookings Api Phrasing Overlay](https://apis.io/overlays/maersk-line/maersk-line-airbookings-api-phrasing-overlay/)
+- [Maersk Bill Of Lading Api Phrasing Overlay](https://apis.io/overlays/maersk-line/maersk-line-bill-of-lading-api-phrasing-overlay/)
+- [Maersk Bookings Api Phrasing Overlay](https://apis.io/overlays/maersk-line/maersk-line-bookings-api-phrasing-overlay/)
+- [Maersk Containers Api Phrasing Overlay](https://apis.io/overlays/maersk-line/maersk-line-containers-api-phrasing-overlay/)
+- [Maersk Demurragedetention Api Phrasing Overlay](https://apis.io/overlays/maersk-line/maersk-line-demurragedetention-api-phrasing-overlay/)
+- [Maersk Locations Api Phrasing Overlay](https://apis.io/overlays/maersk-line/maersk-line-locations-api-phrasing-overlay/)
+- [Maersk Offers Api Phrasing Overlay](https://apis.io/overlays/maersk-line/maersk-line-offers-api-phrasing-overlay/)
+- [Maersk Schedules Api Phrasing Overlay](https://apis.io/overlays/maersk-line/maersk-line-schedules-api-phrasing-overlay/)
+- [Maersk Tracking Api Phrasing Overlay](https://apis.io/overlays/maersk-line/maersk-line-tracking-api-phrasing-overlay/)
+- [Maersk Vgm Api Phrasing Overlay](https://apis.io/overlays/maersk-line/maersk-line-vgm-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Maersk — jsonschema rules](https://apis.io/rules/maersk-line/maersk-line-jsonschema-spectral-rules/)
+- [Maersk API Rules](https://apis.io/rules/maersk-line/maersk-line-rules/)
 - [Maersk — maersk rules](https://apis.io/rules/maersk-line/maersk-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Maersk Line Authentication](https://apis.io/security/maersk-line/maersk-line-authentication/)
-- [Maersk Line Domain Security](https://apis.io/security/maersk-line/maersk-line-domain-security/)
-- [Maersk Line Vulnerability Disclosure](https://apis.io/security/maersk-line/maersk-line-vulnerability-disclosure/)
+- [Maersk Authentication](https://apis.io/security/maersk-line/maersk-line-authentication/)
+- [Maersk Domain Security](https://apis.io/security/maersk-line/maersk-line-domain-security/)
+- [Maersk Vulnerability Disclosure](https://apis.io/security/maersk-line/maersk-line-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Maersk Line Scopes](https://apis.io/scopes/maersk-line/maersk-line-scopes/)
+- [Maersk Scopes](https://apis.io/scopes/maersk-line/maersk-line-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Maersk Line Plans Pricing](https://apis.io/plans/maersk-line/maersk-line-plans-pricing/)
+- [Maersk Plans Pricing](https://apis.io/plans/maersk-line/maersk-line-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Maersk Line Rate Limits](https://apis.io/rate-limits/maersk-line/maersk-line-rate-limits/)
+- [Maersk Rate Limits](https://apis.io/rate-limits/maersk-line/maersk-line-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Maersk Line Finops](https://apis.io/finops/maersk-line/maersk-line-finops/)
+- [Maersk Finops](https://apis.io/finops/maersk-line/maersk-line-finops/)
 
 ## Where to find this API
 
@@ -194,6 +210,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.maersk.com/)
 - [Documentation](https://developer.maersk.com/api-catalogue)
 - [Getting started](https://developer.maersk.com/support/getting-started-api)
+- [Sign up](https://www.maersk.com/portaluser/register/)
 - [Support](https://developer.maersk.com/support/:tabName)
 - [Blog](https://www.maersk.com/news)
 - [Terms of service](https://www.maersk.com/terms)
@@ -202,18 +219,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 44.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 46.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 62.5 |
-| Contract quality | 65.5 |
+| Discoverability | 69.6 |
+| Contract quality | 73.3 |
 | Contract governance | 27.3 |
-| Operational transparency | 15.8 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 39.3 |
-| Access clarity | 28.9 |
+| Access clarity | 27.7 |
 
-**Agent readiness 21.8** — agent-aware
+**Agent readiness 22.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -224,7 +241,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | documented (partial credit) |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -238,6 +255,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
 
