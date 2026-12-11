@@ -96,11 +96,12 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Maersk Agentic Access](https://apis.io/agentic-access/maersk-line/maersk-line-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (4)
 
 The data models the API reads and writes.
 
 - [Maersk Ocean Booking](https://apis.io/schemas/maersk-line/maersk-booking/)
+- [TransportDocument](https://apis.io/schemas/maersk-line/maersk-line-transport-document/)
 - [Maersk Product Offer](https://apis.io/schemas/maersk-line/maersk-product-offer/)
 - [Maersk Shipment](https://apis.io/schemas/maersk-line/maersk-shipment/)
 
